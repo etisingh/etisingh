@@ -1,0 +1,16 @@
+{
+	"name": "datafactory-restapi",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "af85ab17-f59e-46cb-a283-4205d655307b",
+		"tenantId": "f4dc3130-665b-402f-a161-3fbb841326b8"
+	}
+}
